@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ML Pilot | Home</title>
+<link rel="stylesheet" href="css/style.css">
+<script src="js/script.js" defer></script>
+<style>
+/* Warm welcome animation */
+.welcome-message {
+  font-size: 1.3rem;
+  color: #ffd700;
+  text-align: center;
+  margin: 20px 0;
+  animation: fadeIn 2s ease-in-out forwards;
+  opacity: 0;
+}
+
+@keyframes fadeIn {
+  to { opacity: 1; }
+}
+
+/* Glowing hero title */
+.hero h1 {
+  color: #fff;
+  text-shadow: 0 0 10px #ffd700, 0 0 20px #ff9900, 0 0 30px #ff6600;
+  animation: glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 5px #ffd700, 0 0 10px #ff9900; }
+  to { text-shadow: 0 0 20px #ffd700, 0 0 40px #ff6600; }
+}
+
+/* Smooth fade-in for hero paragraphs */
+.hero p {
+  opacity: 0;
+  animation: fadeInText 1.5s forwards;
+  animation-delay: 0.5s;
+}
+
+@keyframes fadeInText {
+  to { opacity: 1; }
+}
+
+/* Animate buttons slightly */
+.btn {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #ffcc00;
+}
+</style>
+</head>
+<body>
+
+<!-- ⭐ FIXED: Only ONE header -->
+<header>
+  <div class="container header-inner">
+    <div class="logo"><span class="spark">PS</span> Pilot Service</div>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="extra.html">Gallery</a></li>
+        <li><a href="login.html">Login</a></li>
+        <li><a href="register.html">Register</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- ⭐ FIXED: Hero video OUTSIDE header -->
+<section class="video-hero">
+  <video autoplay loop muted playsinline class="bg-video">
+    <source src="mlvideo.mp4" type="video/mp4">
+  </video>
+
+  <div class="overlay"></div>
+
+  <div class="hero-content">
+    <h1>Hello Player</h1>
+    <p>Your Trusted ML Pilot, Safe, Fast, and Professional</p>
+    <a href="about.html" class="hero-btn">Learn More</a>
+  </div>
+</section>
+
+<main class="container">
+
+  <!-- Warm welcome -->
+  <div class="welcome-message">
+    Welcome to ML Pilot Service! Sit back, relax, and let the climbing begin! 🚀
+  </div>
+
+  <section class="hero card">
+    <div class="left">
+      <h1>Trusted ML Pilot Service</h1>
+      <p>Is your partner not letting you play?</p>
+      <p>Too busy with school?</p>
+      <p>Want to rank up without the stress?</p>
+      <p>Don’t worry, I’m here to help you climb!</p>
+      <p><strong>Safety Promise:</strong> We require account credentials only for the duration of the service. We never steal or keep accounts.</p>
+      <div style="margin-top:12px">
+        <a href="services.html" class="btn">Book a Service</a>
+      </div>
+    </div>
+    <div id="account-box" class="card" style="min-width:260px"></div>
+  </section>
+
+  <section class="features">
+    <div class="feature card">
+      <h3>What We Offer</h3>
+      <ul style="margin-top:8px;line-height:1.6;color:#ddd">
+        <li>Rank boosting per star (clear pricing below)</li>
+        <li>Secure handling, fast deliveries</li>
+        <li>Proven achievements (see Gallery)</li>
+      </ul>
+    </div>
+    <div class="feature card">
+      <h3>Why Choose Us</h3>
+      <p>Strongest Gold Laner.</p>
+      <p>High WR, verified matches, fast turnaround.</p>
+      <p>Safe.</p>
+      <p>Secure Winstreak.</p>
+    </div>
+  </section>
+
+  <div class="footer">© 2025 ML Pilot Service</div>
+</main>
+
+</body>
+</html>
